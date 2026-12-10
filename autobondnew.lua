@@ -1,3 +1,5 @@
+-- Open Source --
+-- Discord: https://discord.com/invite/usv255Pw4t --
 if getgenv and getgenv().TzuanAutoBondRunning then
     warn("[Tzuan] Auto Bond Farm is already running.")
     return
